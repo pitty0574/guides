@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pitty0574.github.io/guides/sitemap.xml
