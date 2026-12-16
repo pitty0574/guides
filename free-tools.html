@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>台灣 Muse 實戰指令庫 — 免費，點開就能貼</title>
+<meta name="description" content="Meta Muse 台灣怎麼用：10 個可直接複製貼上的交辦指令、台灣版限制速查、邀請碼兌換說明。不用註冊，免費使用。">
+<style>
+*{box-sizing:border-box}body{font-family:-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;max-width:760px;margin:0 auto;padding:24px 16px 60px;line-height:1.7;color:#1a1a1a;background:#fff}
+h1{font-size:27px;line-height:1.35;margin:8px 0}h2{margin-top:36px;font-size:21px}.sub{color:#555}
+.card{border:1px solid #e3e3e3;border-radius:12px;padding:14px 16px;margin:14px 0;background:#fafafa}
+.card h3{margin:0 0 6px;font-size:16px}.card p{margin:0 0 10px;color:#444;font-size:14px}
+pre{white-space:pre-wrap;word-break:break-word;background:#111;color:#f2f2f2;border-radius:8px;padding:12px;font-size:14px;line-height:1.6;margin:0 0 10px;font-family:inherit}
+button{background:#111;color:#fff;border:0;border-radius:8px;padding:10px 18px;font-size:15px;cursor:pointer;width:100%}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #ddd;padding:8px;text-align:left}
+.invite{background:#fff8e6;border:1px solid #f0d48a;border-radius:12px;padding:16px;margin:20px 0}
+.cta{background:#f0f6ff;border:1px solid #c8ddf5;border-radius:12px;padding:18px;margin:32px 0}a{color:#0969da}
+.disclaimer{color:#888;font-size:13px;margin-top:40px}.code{font-size:22px;font-weight:700;letter-spacing:1px}
+</style></head><body>
+<p class="sub">台灣 Muse 實戰日記 · 免費指令庫</p>
+<h1>台灣 Muse 實戰指令庫</h1>
+<p>不用註冊、不用留 email。點「複製」，貼給你的 Muse，改掉【括號】裡的內容就能用。這些是我每天真的在用的交辦寫法。</p>
+<div class="invite"><h2 style="margin-top:0">還沒註冊？邀請碼先兌換</h2>
+<p>註冊後 <strong>48 小時內</strong>兌換邀請碼，雙方各多 10 億代幣、永不過期。錯過就沒了，新手最容易漏這一步。</p>
+<p class="code" id="invite-code">UX9PFF</p>
+<p class="sub">下載 App Store / Google Play 搜尋「Muse from Meta」，或開 muse.ai。</p></div>
+<h2>10 個可直接貼的指令</h2>
+<div id="list"></div>
+<h2>台灣版限制速查</h2>
+<table><tr><th>項目</th><th>台灣現況</th></tr>
+<tr><td>代打電話 / 代付</td><td>尚未開放</td></tr>
+<tr><td>LINE</td><td>不能接</td></tr>
+<tr><td>結帳付款</td><td>Stripe Link 台灣不能用，最後付款多半自己完成</td></tr>
+<tr><td>能用的</td><td>雲端背景任務、連 Gmail / 行事曆、排程、11 家在地合作夥伴</td></tr>
+<tr><td>權限順序</td><td>先全部「僅讀取」，用順再放寬寄信、改行程</td></tr>
+<tr><td>代幣</td><td>用量額度，任務越複雜扣越多；邀請碼 48 小時內兌換</td></tr></table>
+<h2>更多台灣用法</h2>
+<ul>
+<li><a href="https://pitty0574.github.io/guides/meta-muse-taiwan-guide.html">Meta Muse 台灣上手指南</a></li>
+<li><a href="muse-taiwan-how-to-use.html">Muse 台灣怎麼用？下載、開通與第一個任務</a></li>
+<li><a href="muse-tokens-explained.html">Muse 代幣是什麼？</a></li>
+<li><a href="muse-vs-chatgpt.html">Muse 跟 ChatGPT 差在哪？</a></li>
+</ul>
+<div class="cta"><strong>想要完整版？</strong>
+<p>《Meta Muse 台灣上手實戰手冊》有 10 組交辦指令範本＋台灣限制完整整理。先拿<a href="https://pitty.gumroad.com/l/mnvqsr">免費試讀</a>，覺得有用再考慮付費版（US$5.99，約 NT$198）。</p></div>
+<p class="disclaimer">個人使用整理，與 Meta 及文中合作夥伴無合作或代言關係。功能以 Muse App 實際畫面為準。</p>
+<script>
+const T=[
+["1. 信箱整理（新手第一週）","新手先連 Gmail、權限僅讀取，每天早上分類。","幫我整理信箱：分成「今天要回／可以等／純通知」三類，每類列寄件者和一句摘要。只讀取，不要寄信、不要刪除。"],
+["2. 比價（台灣賣場）","最便宜那筆常常是第三方賣家，省小錢賠保固。","幫我比較蝦皮、PChome、momo 的【商品】，列最便宜的三筆，註明是不是官方賣場、保固多久、運費多少。"],
+["3. 盯價盯庫存","貼網址，它在雲端每 6 小時幫你看。","盯著這個商品網址：【貼網址】。每 6 小時查一次價格和庫存，降到【目標價】以下或補貨時通知我。不要下單。"],
+["4. 排程提醒","把重複的事交給排程，不要靠記性。","每天早上 8 點提醒我【事項】，並附上今天行事曆的第一個行程。週末不用提醒。"],
+["5. 會議前重點","開會前一頁看懂，不用翻整份資料。","這是【會議名稱】的資料：【貼內容或檔案】。整理成一頁重點：要決定的事、風險、我該先問的問題。"],
+["6. 採購清單","家裡缺什麼一次列清，附比價。","我要買：【清單】。幫我查台灣各賣場價格，整理成一張表：品項、最便宜賣場、價格、連結。先不要下單。"],
+["7. IG 收藏變行程","收藏一堆美食從沒整理過？","讀我的 IG 收藏，把【城市】的餐廳依地點排成一日行程，標出每間的招牌和大概位置。"],
+["8. 檔案整理","先給分類規則，它照規則搬。","整理我的【資料夾】：依【年份／專案】分類，檔名統一成「日期_主題」。先列出你打算怎麼搬，我確認後再動。"],
+["9. 草稿先行（最重要）","對外發送一律先給你看，邊界先講。","之後所有要對外發送的內容（貼文、留言、寄信），一律先把草稿給我確認，我回「發」才送出。失敗就跳過，不要連續重試。"],
+["10. 交辦公式","任務＋範圍＋完成標準＋交付形式，返工少一半。","任務：【要做什麼】。範圍：只做【範圍】，不要碰【禁區】。完成標準：【怎樣算做完】。交付：用【格式】給我，截止【時間】。"]];
+const list=document.getElementById('list');
+T.forEach(function(x){var div=document.createElement('div');div.className='card';
+div.innerHTML='<h3>'+x[0]+'</h3><p>'+x[1]+'</p><pre></pre><button>複製指令</button>';
+div.querySelector('pre').textContent=x[2];
+div.querySelector('button').onclick=function(e){navigator.clipboard.writeText(x[2]).then(function(){e.target.textContent='已複製 ✓';}).catch(function(){e.target.textContent='複製失敗，請長按選取';});
+setTimeout(function(){e.target.textContent='複製指令';},2000);};
+list.appendChild(div);});
+</script></body></html>
